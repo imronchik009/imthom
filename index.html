@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AnsorMed Landing Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #fff;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    header .logo {
+      display: flex;
+      align-items: center;
+      font-size: 20px;
+      font-weight: bold;
+      color: #e63946;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      color: #e63946;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px;
+      background: url('https://img.freepik.com/free-photo/medical-stethoscope_1421-72.jpg') no-repeat center/cover;
+      color: white;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h1 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .hero-text button {
+      background: #e63946;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .hero-text button:hover {
+      background: #d62828;
+    }
+
+    .services {
+      background: #fff;
+      padding: 50px;
+      text-align: center;
+    }
+
+    .services h2 {
+      margin-bottom: 30px;
+      font-size: 24px;
+    }
+
+    .service-items {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .service {
+      width: 250px;
+      text-align: left;
+    }
+
+    .service img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .contact {
+      background: #00b4d8;
+      padding: 50px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      color: white;
+    }
+
+    .contact form {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      color: black;
+    }
+
+    .contact input, .contact textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .contact button {
+      background: #2a9d8f;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer a {
+      color: #e63946;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">AnsorMed</div>
+    <nav>
+      <ul>
+        <li><a href="#">Xizmatlar</a></li>
+        <li><a href="#">Dorilar</a></li>
+        <li><a href="#">Asil</a></li>
+        <li><a href="#">Bepul Tekshiruv</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Tabiiy davolash usullari yordamida kasalliklardan xalos bo’ling.</h1>
+      <button>Bepul Tekshiruv</button>
+    </div>
+    <div class="hero-img">
+      <img src="https:https://img.favpng.com/23/10/21/al-hikmah-hijama-centre-bekam-cupping-therapy-plastic-bottle-png-favpng-DH99mGynjdNwM3PmkQnq6NfyG.jpg" alt="Doctor" width="300">
+    </div>
+  </section>
+
+  <section class="services">
+    <h2>Xizmatlar</h2>
+    <div class="service-items">
+      <div class="service">
+        <img src="./63531bd7532db016711e2e982388e3494c3770f1 (1).png" alt="">
+        <h3>Hijoma</h3>
+        <p>Hijoma qadimiy tabobat usuli bo’lib, qon aylanishini yaxshilaydi...</p>
+      </div>
+      <div class="service">
+        <img src="./b6ac4c9df6ec3ecfd4c3552a738c4d8421651c8f.png" alt="Manual terapiya">
+        <h3>Manual terapiya</h3>
+        <p>Bel og’rig’i, bo’yin og’rig’ini yo’qotishda yordam beradi...</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="map">
+      <img src="https://maps.googleapis.com/maps/api/staticmap?center=Tashkent&zoom=12&size=400x300&key=YOUR_API_KEY" alt="Map">
+    </div>
+    <form>
+      <h3>Contact me</h3>
+      <input type="text" placeholder="Ism">
+      <input type="email" placeholder="Email">
+      <textarea rows="4" placeholder="Xabar"></textarea>
+      <button type="submit">Yuborish</button>
